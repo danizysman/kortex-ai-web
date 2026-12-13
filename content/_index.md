@@ -1,7 +1,7 @@
 ---
 title: "Kortex Intelligence | Bridging the Agentic Deployment Gap"
 hero:
-  title: "Bridging the <span class=\"text-kortex-blue\">Agentic Deployment Gap</span>"
+  title: "Bridging the <span class=\"text-kortex-clay\">Agentic Deployment Gap</span>"
   paragraphs:
     - "The gap between buying AI tools and actual workforce adoption is massive. I help enterprise organizations and AI platforms build the secure workflows, technical roadmaps, and hands-on enablement required to move teams from AI tourists to production-ready operators, using a battle-tested enablement methodology."
     - "Kortex Intelligence provides fractional consulting and rapid implementation cycles for enterprise AI enablement. We bridge the \"agentic deployment gap\" by building the training roadmaps, cognitive frameworks, and hands-on enablement required to move both technical and non-technical teams to production-ready operators."
