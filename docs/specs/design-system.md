@@ -31,6 +31,7 @@ Maintain a cohesive, light-mode-only editorial design across `kortexintelligence
 4. **Diagram & Embedded Media Parity:**
    - Mermaid diagrams must initialize with `theme: 'base'` using `#FAF5EC` fills, `#C56A3C` borders, and `#1F1915` text.
    - Any new `html_diagram` or SVG embedded in `content/case-studies/*.md` must use the light `kortex-*` tokens—never `#0f172a`, `#1e293b`, or `#38bdf8`.
+   - All `html_diagram` blocks must stack vertically below `lg` (`1024px`) with directional connectors (`flex-col lg:flex-row`) so mobile viewports (`375px`) never require horizontal scrolling.
    - External dark-mode video embeds (`loom_url`) must sit inside a framed `bg-kortex-ink border border-kortex-rule rounded-md` wrapper.
 5. **Front-Matter & Analytics Stability:**
    - Do not rename or remove existing `.Params` keys (`hero`, `how_we_help`, `methodology`, `why_partner`, `lead_architect`, `context`, `deliverable`, `loom_url`, `diagram`, `html_diagram`, `challenge`, `solution`, `impact`).
