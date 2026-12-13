@@ -40,5 +40,5 @@ Maintain a cohesive, light-mode-only editorial design across `kortexintelligence
 Before merging any PR touching `layouts/`, `static/logo.svg`, or `content/`:
 - [ ] `hugo --gc --minify` exits with status `0`.
 - [ ] Zero occurrences of `slate-`, `sky-`, `#0f172a`, `#1e293b`, `#38bdf8`, or `dark:` exist in `layouts/` or `static/logo.svg`.
-- [ ] All body and heading text pairs meet WCAG 2.2 AA contrast (`>= 4.5:1`).
+- [ ] All text pairs meet WCAG 2.2 AA contrast (`>= 4.5:1` for normal text, `>= 3.0:1` for large text `>= 24px`).
 - [ ] Verified on desktop (`1280px`) and mobile (`375px`) viewports via `hugo server -D` with no horizontal overflow.
