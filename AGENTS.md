@@ -1,7 +1,7 @@
 # AGENTS.md — kortexintelligence.com (Hugo)
 
 ## Design System & Visual Direction
-- **Primary Skill:** Follow `.gemini/skills/terracotta/SKILL.md` and `.gemini/skills/terracotta/DESIGN.md` for all UI, layout, typography, and component decisions.
+- **Primary Skill:** Follow `~/.gemini/skills/terracotta/SKILL.md` and `.gemini/skills/terracotta/DESIGN.md` for all UI, layout, typography, and component decisions.
 - **Design Spec (Source of Truth):** Read `docs/specs/design-system.md` before modifying any file in `layouts/`, `static/logo.svg`, or `content/`, and verify every item in Section 3 (Definition of Done) before completing the task.
 - **Light Mode Only (Non-Negotiable):** This site is intentionally light-mode only. Never add `dark:` Tailwind variants, `@media (prefers-color-scheme: dark)` blocks, theme toggles, or dark page backgrounds. Always include `<meta name="color-scheme" content="light">` in `layouts/_default/baseof.html`.
 - **Canonical Palette Mapping (Warm Cream + Terracotta):**
