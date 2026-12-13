@@ -1,19 +1,33 @@
 {{ define "main" }}
 <article class="max-w-4xl mx-auto px-6 py-20">
     <header class="mb-12">
-        <h1 class="text-4xl md:text-5xl font-extrabold text-white mb-4">{{ .Title }}</h1>
-        <div class="bg-slate-800/50 border border-slate-700 p-6 rounded-lg text-slate-300">
-            <p><strong class="text-white">The Context:</strong> {{ .Params.context | safeHTML }}</p>
-            <p class="mt-2"><strong class="text-white">The Deliverable:</strong> {{ .Params.deliverable | safeHTML }}
-            </p>
+        <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-3">Case Study</span>
+        <h1 class="font-display font-normal text-4xl md:text-5xl tracking-[-0.02em] text-kortex-ink mb-6">{{ .Title }}</h1>
+        <div class="bg-kortex-paper border border-kortex-rule p-6 rounded-lg text-kortex-umber space-y-2">
+            <p><strong class="text-kortex-ink font-semibold">The Context:</strong> {{ .Params.context | safeHTML }}</p>
+            <p><strong class="text-kortex-ink font-semibold">The Deliverable:</strong> {{ .Params.deliverable | safeHTML }}</p>
         </div>
     </header>
 
     {{ if .Params.loom_url }}
     <div
-        class="relative w-full aspect-video rounded-xl overflow-hidden border border-slate-700 shadow-2xl bg-slate-900 mb-12">
+        class="relative w-full aspect-video rounded-md overflow-hidden border border-kortex-rule bg-kortex-ink mb-12">
         <iframe src="{{ .Params.loom_url }}" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen
             class="absolute top-0 left-0 w-full h-full"></iframe>
+    </div>
+    {{ end }}
+
+    {{ if .Params.diagram }}
+    <div class="mb-12 bg-kortex-paper border border-kortex-rule rounded-lg p-6 md:p-8 flex justify-center overflow-x-auto">
+        <div class="mermaid">
+{{ .Params.diagram | safeHTML }}
+        </div>
+    </div>
+    {{ end }}
+
+    {{ if .Params.html_diagram }}
+    <div class="mb-12 overflow-x-auto">
+        {{ .Params.html_diagram | safeHTML }}
     </div>
     {{ end }}
 
@@ -25,13 +39,13 @@
 
     <div class="{{ $gridClass }} mb-12">
         <div>
-            <h4 class="text-white font-bold mb-2">The Challenge</h4>
-            <p class="text-slate-400 text-sm leading-relaxed">{{ .Params.challenge | safeHTML }}</p>
+            <h4 class="font-mono text-xs uppercase tracking-[0.12em] font-semibold text-kortex-ink mb-3">The Challenge</h4>
+            <p class="text-kortex-umber text-sm leading-relaxed">{{ .Params.challenge | safeHTML }}</p>
         </div>
         <div>
-            <h4 class="text-white font-bold mb-2">The Solution</h4>
+            <h4 class="font-mono text-xs uppercase tracking-[0.12em] font-semibold text-kortex-ink mb-3">The Solution</h4>
             <ul
-                class="text-slate-400 text-sm leading-relaxed space-y-2 list-disc pl-4 [&_strong]:text-slate-300 [&_strong]:font-bold">
+                class="text-kortex-umber text-sm leading-relaxed space-y-2 list-disc pl-4 marker:text-kortex-terracotta [&_strong]:text-kortex-ink [&_strong]:font-semibold">
                 {{ range .Params.solution }}
                 <li>{{ . | markdownify }}</li>
                 {{ end }}
@@ -39,8 +53,8 @@
         </div>
         {{ if $hasImpact }}
         <div>
-            <h4 class="text-white font-bold mb-2">The Impact</h4>
-            <ul class="text-slate-400 text-sm leading-relaxed space-y-2 list-disc pl-4">
+            <h4 class="font-mono text-xs uppercase tracking-[0.12em] font-semibold text-kortex-ink mb-3">The Impact</h4>
+            <ul class="text-kortex-umber text-sm leading-relaxed space-y-2 list-disc pl-4 marker:text-kortex-terracotta">
                 {{ range .Params.impact }}
                 <li>{{ . | safeHTML }}</li>
                 {{ end }}
@@ -49,9 +63,9 @@
         {{ end }}
     </div>
 
-    <div class="border-t border-slate-800 pt-8">
-        <a href="/" class="text-kortex-blue hover:underline flex items-center gap-2">
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+    <div class="border-t border-kortex-rule pt-8">
+        <a href="/" class="inline-flex items-center gap-2 min-h-[44px] px-2.5 -mx-2.5 rounded font-mono text-xs uppercase tracking-[0.08em] font-semibold text-kortex-ink hover:text-kortex-clay hover:bg-kortex-paper transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta focus-visible:ring-offset-2 focus-visible:ring-offset-kortex-cream">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-kortex-terracotta" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                 <path fill-rule="evenodd"
                     d="M9.707 16.707a1 1 0 01-1.414 0l-6-6a1 1 0 010-1.414l6-6a1 1 0 011.414 1.414L5.414 9H17a1 1 0 110 2H5.414l4.293 4.293a1 1 0 010 1.414z"
                     clip-rule="evenodd" />

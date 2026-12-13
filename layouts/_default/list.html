@@ -1,15 +1,15 @@
 {{ define "main" }}
 <div class="max-w-4xl mx-auto px-6 py-20">
-    <h1 class="text-4xl font-extrabold text-white mb-12">{{ .Title }}</h1>
+    <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-3">Archive // {{ .Title }}</span>
+    <h1 class="font-display font-normal text-4xl md:text-5xl tracking-[-0.02em] text-kortex-ink mb-12">{{ .Title }}</h1>
     <div class="space-y-12">
         {{ range .Pages }}
-        <div class="border-b border-slate-800 pb-8">
-            <h2 class="text-2xl font-bold text-white mb-2">
-                <a href="{{ .RelPermalink }}" class="hover:text-kortex-blue transition-colors">{{ .Title }}</a>
+        <div class="border-b border-kortex-rule pb-8">
+            <h2 class="font-display font-normal text-2xl tracking-[-0.02em] text-kortex-ink mb-2">
+                <a href="{{ .RelPermalink }}" class="hover:text-kortex-clay hover:underline decoration-kortex-terracotta underline-offset-4 transition-colors rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta focus-visible:ring-offset-2 focus-visible:ring-offset-kortex-cream">{{ .Title }}</a>
             </h2>
-            <p class="text-slate-400 text-sm leading-relaxed mb-4">{{ .Params.context }}</p>
-            <a href="{{ .RelPermalink }}" class="text-kortex-blue hover:underline text-sm font-semibold">Read Case Study
-                &rarr;</a>
+            <p class="text-kortex-umber text-sm leading-relaxed mb-4">{{ .Params.context | safeHTML }}</p>
+            <a href="{{ .RelPermalink }}" class="inline-flex items-center min-h-[44px] px-2 -mx-2 rounded font-mono text-xs uppercase tracking-[0.08em] font-semibold text-kortex-ink hover:text-kortex-clay hover:bg-kortex-paper underline decoration-kortex-terracotta underline-offset-4 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta focus-visible:ring-offset-2 focus-visible:ring-offset-kortex-cream">Read Case Study &rarr;</a>
         </div>
         {{ end }}
     </div>
