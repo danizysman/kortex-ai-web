@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none" role="img" aria-label="Local-First Hybrid RAG and MCP Server vertical stack diagram">
+  <rect width="640" height="360" rx="8" fill="#FAF5EC"/>
+  <rect x="0.5" y="0.5" width="639" height="359" rx="7.5" stroke="#DDD0BC"/>
+
+  <!-- Header label -->
+  <text x="28" y="34" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.5" fill="#7A6D62">HYBRID RETRIEVAL STACK // LOCAL-FIRST + MCP</text>
+  <line x1="28" y1="48" x2="612" y2="48" stroke="#DDD0BC" stroke-width="1"/>
+
+  <!-- Left column: Ingestion & Local Store -->
+  <rect x="28" y="72" width="176" height="60" rx="6" fill="#F3E9D8" stroke="#DDD0BC"/>
+  <text x="116" y="97" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="600" fill="#1F1915">Parquet Snapshots</text>
+  <text x="116" y="116" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#574C43">Versioned Artifacts</text>
+
+  <line x1="116" y1="132" x2="116" y2="156" stroke="#C56A3C" stroke-width="1.5"/>
+  <polygon points="116,162 111,154 121,154" fill="#C56A3C"/>
+
+  <rect x="28" y="164" width="176" height="60" rx="6" fill="#F3E9D8" stroke="#C56A3C" stroke-width="1.5"/>
+  <text x="116" y="189" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="600" fill="#1F1915">Embedded DuckDB</text>
+  <text x="116" y="208" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#A65329">SQL + Metadata Filter</text>
+
+  <line x1="116" y1="224" x2="116" y2="248" stroke="#C56A3C" stroke-width="1.5"/>
+  <polygon points="116,254 111,246 121,246" fill="#C56A3C"/>
+
+  <rect x="28" y="256" width="176" height="60" rx="6" fill="#F3E9D8" stroke="#DDD0BC"/>
+  <text x="116" y="281" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="600" fill="#1F1915">FastEmbed</text>
+  <text x="116" y="300" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#574C43">ONNX Local Vectors</text>
+
+  <!-- Connector arrows to Center -->
+  <line x1="204" y1="194" x2="244" y2="194" stroke="#574C43" stroke-width="1.5"/>
+  <polygon points="250,194 242,189 242,199" fill="#574C43"/>
+  <line x1="204" y1="286" x2="226" y2="286" stroke="#574C43" stroke-width="1.5"/>
+  <line x1="226" y1="286" x2="226" y2="210" stroke="#574C43" stroke-width="1.5"/>
+  <line x1="226" y1="210" x2="244" y2="210" stroke="#574C43" stroke-width="1.5"/>
+  <polygon points="250,210 242,205 242,215" fill="#574C43"/>
+
+  <!-- Center: Hybrid Retrieval Core -->
+  <rect x="252" y="138" width="152" height="120" rx="6" fill="#FAF5EC" stroke="#C56A3C" stroke-width="1.5"/>
+  <text x="328" y="166" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600" fill="#C56A3C">HYBRID ENGINE</text>
+  <rect x="268" y="178" width="120" height="32" rx="4" fill="#F3E9D8" stroke="#DDD0BC"/>
+  <text x="328" y="198" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="600" fill="#1F1915">Qdrant Cloud</text>
+  <rect x="268" y="216" width="120" height="28" rx="4" fill="#F3E9D8" stroke="#DDD0BC"/>
+  <text x="328" y="234" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#574C43">Deterministic Rank</text>
+
+  <!-- Connector to Right -->
+  <line x1="404" y1="198" x2="438" y2="198" stroke="#C56A3C" stroke-width="1.5"/>
+  <polygon points="444,198 436,193 436,203" fill="#C56A3C"/>
+
+  <!-- Right: MCP Server & Agents -->
+  <rect x="446" y="100" width="166" height="84" rx="6" fill="#F3E9D8" stroke="#1F1915" stroke-width="1.5"/>
+  <text x="529" y="128" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="600" fill="#C56A3C">CLOUD RUN</text>
+  <text x="529" y="148" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="600" fill="#1F1915">MCP Server</text>
+  <text x="529" y="168" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#574C43">Auditable Tool Calls</text>
+
+  <line x1="529" y1="184" x2="529" y2="220" stroke="#574C43" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <polygon points="529,226 524,218 534,218" fill="#574C43"/>
+
+  <rect x="446" y="228" width="166" height="60" rx="6" fill="#FAF5EC" stroke="#DDD0BC"/>
+  <text x="529" y="254" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="600" fill="#1F1915">Agent Clients</text>
+  <text x="529" y="272" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#7A6D62">Zero Cloud Bloat</text>
+</svg>
