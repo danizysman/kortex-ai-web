@@ -49,6 +49,8 @@ Memory separation only holds if transitions between slices are policed by determ
 
 A slice is only merged into the working tree when every gate exits zero.
 
+{{< diagram src="/diagrams/elephant-goldfish-loops.html" title="Spec-Driven Agentic Workflow Diagram" caption="Interactive Elephant + Goldfish loop: persistent specs feed stateless slice threads through deterministic gates and adversarial review." >}}
+
 ## Foundations & Prior Art
 
 This protocol builds on three open engineering practices for bounded-context agentic delivery:
