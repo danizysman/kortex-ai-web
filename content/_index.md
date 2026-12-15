@@ -30,7 +30,7 @@ why_partner:
     - "Flexible engagement model: fractional leadership or scoped architecture sprints without full-time overhead or global payroll."
     - "Bilingual (English/Spanish) with direct access to US and Latin American enterprise markets."
 about:
-  eyebrow: "06 // About & Pedigree"
+  eyebrow: "06 // Principal & Pedigree"
   title: "From Computational Biology to Agentic Systems"
   paragraphs:
     - "Before building AI verification engines and agentic harnesses, I spent a decade studying how biological and artificial systems learn—earning an MSc in computational biology and teaching neural computation and cognitive science at MIT. That background shaped how I approach modern AI engineering: intelligence is not a black-box magic trick, and reliable output never happens by accident."

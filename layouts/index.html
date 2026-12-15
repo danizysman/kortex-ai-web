@@ -356,13 +356,28 @@
     </div>
 </section>
 
-<!-- 06 // About & Pedigree -->
+<!-- 06 // Principal & Pedigree -->
 <section id="about" class="max-w-5xl mx-auto px-6 py-20 border-b border-kortex-rule scroll-mt-6">
+    <!-- Full-Width Principal Header -->
+    <div class="flex flex-col sm:flex-row gap-6 sm:gap-8 items-start sm:items-center mb-12">
+        <div class="w-20 h-20 md:w-24 md:h-24 shrink-0 rounded-full bg-kortex-paper border border-kortex-rule overflow-hidden flex items-center justify-center">
+            <img src="{{ .Params.lead_architect.image | relURL }}" alt="{{ .Params.lead_architect.name }}"
+                class="w-full h-full object-cover">
+        </div>
+        <div>
+            <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-2">{{ .Params.about.eyebrow }}</span>
+            <h2 class="font-display font-normal text-3xl md:text-4xl tracking-[-0.02em] text-kortex-ink leading-[1.15] mb-2">
+                {{ .Params.lead_architect.name }} <span class="text-kortex-umber">| {{ .Params.lead_architect.title }}</span>
+            </h2>
+            <p class="text-lg md:text-xl text-kortex-umber leading-relaxed">
+                {{ .Params.about.title | safeHTML }}
+            </p>
+        </div>
+    </div>
+
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
         <!-- Left Column: Narrative + Mens agitat molem Thesis Callout -->
         <div class="lg:col-span-6">
-            <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-3">{{ .Params.about.eyebrow }}</span>
-            <h2 class="font-display font-normal text-3xl md:text-4xl tracking-[-0.02em] text-kortex-ink leading-[1.15] mb-6">{{ .Params.about.title | safeHTML }}</h2>
             <div class="space-y-4 text-kortex-umber text-base leading-relaxed">
                 {{ range .Params.about.paragraphs }}
                 <p>{{ . | safeHTML }}</p>
@@ -412,34 +427,24 @@
     </div>
 </section>
 
-<!-- 07 // Principal -->
+<!-- 07 // Initiate Engagement -->
 <section id="contact" class="max-w-5xl mx-auto px-6 py-20">
-    <div class="flex flex-col md:flex-row gap-10 items-start">
-        <div
-            class="w-24 h-24 shrink-0 rounded-full bg-kortex-paper border border-kortex-rule overflow-hidden flex items-center justify-center">
-            <img src="{{ .Params.lead_architect.image | relURL }}" alt="{{ .Params.lead_architect.name }}"
-                class="w-full h-full object-cover">
+    <div class="max-w-3xl">
+        <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-4">07 // Initiate Engagement</span>
+        <div class="space-y-4 text-kortex-umber text-lg leading-relaxed mb-8">
+            {{ range .Params.lead_architect.paragraphs }}
+            <p>{{ . | safeHTML }}</p>
+            {{ end }}
         </div>
-        <div>
-            <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-2">07 // Principal</span>
-            <h2 class="font-display font-normal text-2xl md:text-3xl tracking-[-0.02em] text-kortex-ink mb-4">
-                {{ .Params.lead_architect.name }} <span class="text-kortex-umber">| {{ .Params.lead_architect.title }}</span>
-            </h2>
-            <div class="space-y-4 text-kortex-umber leading-relaxed text-sm mb-6">
-                {{ range .Params.lead_architect.paragraphs }}
-                <p>{{ . | safeHTML }}</p>
-                {{ end }}
-            </div>
-            <a href="mailto:daniel@kortexintelligence.com"
-                onclick="gtag('event', 'generate_lead', { 'event_category': 'Contact', 'event_label': 'Email_Directly_Button' });"
-                class="bg-kortex-terracotta text-kortex-ink hover:bg-kortex-clay hover:text-kortex-paper font-mono text-xs sm:text-sm uppercase tracking-[0.08em] font-semibold px-6 py-3 min-h-[44px] rounded-md transition-colors inline-flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta focus-visible:ring-offset-2 focus-visible:ring-offset-kortex-cream">
-                <svg role="img" viewBox="0 0 24 24" class="h-4 w-4 fill-current" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                    <title>Email</title>
-                    <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/>
-                </svg>
-                daniel@kortexintelligence.com
-            </a>
-        </div>
+        <a href="mailto:daniel@kortexintelligence.com"
+            onclick="gtag('event', 'generate_lead', { 'event_category': 'Contact', 'event_label': 'Email_Directly_Button' });"
+            class="bg-kortex-terracotta text-kortex-ink hover:bg-kortex-clay hover:text-kortex-paper font-mono text-xs sm:text-sm uppercase tracking-[0.08em] font-semibold px-6 py-3 min-h-[44px] rounded-md transition-colors inline-flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta focus-visible:ring-offset-2 focus-visible:ring-offset-kortex-cream">
+            <svg role="img" viewBox="0 0 24 24" class="h-4 w-4 fill-current" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <title>Email</title>
+                <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/>
+            </svg>
+            daniel@kortexintelligence.com
+        </a>
     </div>
 </section>
 
