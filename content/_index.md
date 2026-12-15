@@ -77,5 +77,4 @@ lead_architect:
   image: "0194_7761.jpg"
   paragraphs:
     - "I built Kortex Intelligence to solve a specific bottleneck: organizations invest heavily in frontier AI models and agentic tools, yet lack the architectural guardrails and hands-on enablement required to deploy them reliably in production."
-    - "My background sits at the intersection of computational neuroscience, systems architecture, and evidence-centered learning design. After leading AI curriculum, assessment, and technical strategy at MIT, DeepLearning.AI, Factored, Workera, and DataCamp, I now operate as a fractional architect partnering directly with technical leaders to ship verifiable AI systems and capable teams."
 ---
