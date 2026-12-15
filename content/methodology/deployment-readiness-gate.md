@@ -24,7 +24,7 @@ Across these workflows, four calibrated presets expose common failure patterns:
 The simulation engine runs in pure TypeScript with zero React or DOM imports, separating deterministic math from the interface:
 
 1. **Six-Gate Sequential Circuit-Breaker:** Evaluates proposals across Target Outcome, Workflow Dependencies, Pre-Build Data Governance, Value Capture & Asymmetric Risk, Resource & Multi-Team TCO, and Investment & Ownership Exit. Proposals halt with a `CAPITAL_HOLD` when downstream bottlenecks or unbudgeted SME verification overhead erase gross gains.
-2. **Sakasegawa $G/G/c$ Queuing & Batch Simulator:** Models Baseline, AI-Naive, and AI-Bridged states across prep time, batch wait, multi-reviewer queue wait, and provenance-decomposed verification time, flagging unstable queue regimes (`rho >= 1.0`).
+2. **Sakasegawa G/G/c Queuing & Batch Simulator:** Models Baseline, AI-Naive, and AI-Bridged states across prep time, batch wait, multi-reviewer queue wait, and provenance-decomposed verification time, flagging unstable queue regimes (`rho >= 1.0`).
 3. **Asymmetric Error & Multi-Team TCO:** Computes break-even false-positive thresholds, capacity realization haircuts, and Year-1 Total Cost of Ownership across 1 to 10 teams comparing bespoke wrappers against a shared `SKILL.md` and MCP foundation.
 4. **Stateless Sharing & Executive Export:** Runs 100% client-side with zero backend or token costs. Full scenario state compresses into `#s=` URL hashes via `lz-string` with strict `zod` schema validation, and exports sanitized Markdown or print-ready executive memos.
 
