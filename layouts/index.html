@@ -356,7 +356,63 @@
     </div>
 </section>
 
-<!-- 06 // Principal -->
+<!-- 06 // About & Pedigree -->
+<section id="about" class="max-w-5xl mx-auto px-6 py-20 border-b border-kortex-rule scroll-mt-6">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        <!-- Left Column: Narrative + Mens agitat molem Thesis Callout -->
+        <div class="lg:col-span-6">
+            <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-3">{{ .Params.about.eyebrow }}</span>
+            <h2 class="font-display font-normal text-3xl md:text-4xl tracking-[-0.02em] text-kortex-ink leading-[1.15] mb-6">{{ .Params.about.title | safeHTML }}</h2>
+            <div class="space-y-4 text-kortex-umber text-base leading-relaxed">
+                {{ range .Params.about.paragraphs }}
+                <p>{{ . | safeHTML }}</p>
+                {{ end }}
+            </div>
+
+            <!-- Featured Editorial Quote Card -->
+            <blockquote class="bg-kortex-paper border border-kortex-rule border-l-4 border-l-kortex-terracotta rounded-r-lg p-6 md:p-8 mt-8">
+                <p class="font-display font-normal text-2xl md:text-[1.65rem] tracking-[-0.02em] text-kortex-ink leading-snug mb-2">
+                    {{ .Params.about.quote.latin }}
+                </p>
+                <footer class="font-mono text-xs uppercase tracking-[0.1em] text-kortex-umber mb-5">
+                    {{ .Params.about.quote.attribution | safeHTML }}
+                </footer>
+                <p class="italic font-medium text-kortex-ink text-base mb-3">
+                    {{ .Params.about.quote.thesis }}
+                </p>
+                <p class="text-kortex-umber text-sm md:text-base leading-relaxed">
+                    {{ .Params.about.quote.body }}
+                </p>
+            </blockquote>
+        </div>
+
+        <!-- Right Column: Selected Pedigree Ledger -->
+        <div class="lg:col-span-6 bg-kortex-paper border border-kortex-rule rounded-lg p-6 md:p-8">
+            <h3 class="font-display font-normal text-xl tracking-[-0.02em] text-kortex-ink pb-4 border-b border-kortex-rule">
+                {{ .Params.about.ledger_title }}
+            </h3>
+            <ol class="divide-y divide-kortex-rule">
+                {{ range .Params.about.ledger }}
+                <li class="py-4 first:pt-5 last:pb-1">
+                    <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 mb-1">
+                        <div class="text-kortex-ink text-sm md:text-base leading-snug">
+                            <strong class="font-semibold">{{ .org }}</strong>{{ if .role }} <span class="text-kortex-umber">— <em>{{ .role }}</em></span>{{ end }}
+                        </div>
+                        {{ if .period }}
+                        <span class="font-mono text-xs text-kortex-umber shrink-0">{{ .period }}</span>
+                        {{ end }}
+                    </div>
+                    <p class="text-kortex-umber text-sm leading-relaxed">
+                        {{ .summary | safeHTML }}
+                    </p>
+                </li>
+                {{ end }}
+            </ol>
+        </div>
+    </div>
+</section>
+
+<!-- 07 // Principal -->
 <section id="contact" class="max-w-5xl mx-auto px-6 py-20">
     <div class="flex flex-col md:flex-row gap-10 items-start">
         <div
@@ -365,7 +421,7 @@
                 class="w-full h-full object-cover">
         </div>
         <div>
-            <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-2">06 // Principal</span>
+            <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-2">07 // Principal</span>
             <h2 class="font-display font-normal text-2xl md:text-3xl tracking-[-0.02em] text-kortex-ink mb-4">
                 {{ .Params.lead_architect.name }} <span class="text-kortex-umber">| {{ .Params.lead_architect.title }}</span>
             </h2>

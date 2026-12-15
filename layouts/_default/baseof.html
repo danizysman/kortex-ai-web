@@ -116,9 +116,14 @@
                 <span class="font-display font-normal text-xl tracking-[-0.02em] text-kortex-ink">Kortex Intelligence</span>
             </a>
         </div>
-        <a href="mailto:daniel@kortexintelligence.com" onclick="gtag('event', 'generate_lead', { 'event_category': 'Contact', 'event_label': 'Email_Directly_Button' });" class="inline-flex items-center min-h-[44px] px-2.5 -mx-2.5 rounded text-sm font-semibold text-kortex-ink hover:text-kortex-clay hover:bg-kortex-paper transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta focus-visible:ring-offset-2 focus-visible:ring-offset-kortex-cream">
-            daniel@kortexintelligence.com
-        </a>
+        <div class="flex flex-wrap items-center gap-4 sm:gap-6">
+            <a href="{{ if .IsHome }}#about{{ else }}/#about{{ end }}" class="inline-flex items-center min-h-[44px] px-2.5 -mx-2.5 rounded text-sm font-semibold text-kortex-umber hover:text-kortex-clay hover:bg-kortex-paper transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta focus-visible:ring-offset-2 focus-visible:ring-offset-kortex-cream">
+                About
+            </a>
+            <a href="mailto:daniel@kortexintelligence.com" onclick="gtag('event', 'generate_lead', { 'event_category': 'Contact', 'event_label': 'Email_Directly_Button' });" class="inline-flex items-center min-h-[44px] px-2.5 -mx-2.5 rounded text-sm font-semibold text-kortex-ink hover:text-kortex-clay hover:bg-kortex-paper transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta focus-visible:ring-offset-2 focus-visible:ring-offset-kortex-cream">
+                daniel@kortexintelligence.com
+            </a>
+        </div>
     </nav>
 
     {{ block "main" . }}{{ end }}
