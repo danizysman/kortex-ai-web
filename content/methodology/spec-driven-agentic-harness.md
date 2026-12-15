@@ -2,7 +2,7 @@
 title: "Spec-Driven Agentic Harness: The Elephant + Goldfish Protocol"
 kicker: "Methodology // Bounded-Context Engineering"
 description: "Context-bounded engineering protocol using isolated subagent loops and explicit architectural specs to prevent context rot and regression across multi-slice builds."
-stack: "Antigravity / Claude Code, Bounded Context Loops, Verification Gates"
+stack: "Antigravity / Claude Code, pstack Playbooks, Bounded Context Loops, Verification Gates"
 diagram_image: "/images/elephant-goldfish-loops.svg"
 diagram_alt: "Spec-Driven Agentic Harness diagram showing persistent Elephant architectural specs driving isolated Goldfish subagent slices and automated verification gates"
 ---
@@ -23,8 +23,8 @@ Trying to solve this by stuffing more instructions into a single monolithic sess
 
 The **Elephant** layer holds everything the system must never forget across sessions, models, or contributors. Instead of relying on chat history, architectural intent lives in versioned repository files:
 
-- **Architectural specs:** Canonical data models, token budgets, and non-negotiable system constraints (such as `docs/specs/design-system.md`).
-- **Guardrails and rules:** Machine-readable instructions in `AGENTS.md` or `CLAUDE.md` that define forbidden patterns and required conventions.
+- **Architectural specs:** Canonical data models, token budgets, and non-negotiable system constraints versioned alongside the codebase.
+- **Guardrails and rules:** Machine-readable repository instructions that define forbidden patterns, security boundaries, and required conventions.
 - **Acceptance contracts:** Explicit Definition of Done checklists and schema contracts that remain invariant while implementation details evolve.
 
 Because Elephant memory is disk-backed and reviewed in Git, any agent starting a task reads the exact same source of truth.
@@ -45,9 +45,17 @@ Memory separation only holds if transitions between slices are policed by determ
 
 - **Static checks and linters:** Verify type safety, formatting, and forbidden-token rules.
 - **Unit and integration suites:** Confirm existing contracts still hold alongside new behavior.
-- **Production build checks:** Run the full build pipeline (such as `hugo --gc --minify` or `tsc --noEmit`) and fail hard on any warning or broken link.
+- **Production build checks:** Run the full build and packaging pipeline and fail hard on any compiler error, broken reference, or warning.
 
 A slice is only merged into the working tree when every gate exits zero.
+
+## Foundations & Prior Art
+
+This protocol builds on three open engineering practices for bounded-context agentic delivery:
+
+- **[The Elephant-Goldfish Method (EGM)](https://egm.dev/guide/):** Separates persistent repository memory ("Elephant") from ephemeral execution workers ("Goldfish") so long-running projects do not degrade under context saturation.
+- **[REPPIT Framework (MLOps Community)](https://home.mlops.community/public/blogs/reppit-a-framework-to-ship-production-code-2-3x-faster):** Formalizes structured spec-first planning, isolated execution loops, and deterministic verification to ship production software faster without sacrificing reliability.
+- **[Cursor `pstack` Plugin](https://github.com/cursor/plugins/tree/main/pstack):** Codifies reusable engineering playbooks, explicit architectural checkpoints, and artifact-level verification before declaring work complete.
 
 ## Put Bounded-Context Engineering to Work
 

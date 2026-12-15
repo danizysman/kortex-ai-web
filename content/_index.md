@@ -4,10 +4,10 @@ hero:
   title: "Bridging the <span class=\"text-kortex-clay\">Agentic Deployment Gap</span>"
   paragraphs:
     - "Buying AI licenses is easy. Shipping reliable agentic systems and building real team capability is where organizations stall."
-    - "Kortex Intelligence is a fractional architecture and learning-engineering practice. I partner with engineering leaders and AI platforms to combine spec-driven agentic workflows, deterministic data architectures, and Evidence-Centered Design, moving systems and teams from fragile demos to production-ready operators."
+    - "Kortex Intelligence is an independent AI architecture and learning-engineering consultancy. Through fractional leadership and scoped engagements, I partner with engineering teams and AI platforms to combine spec-driven workflows, deterministic data pipelines, and Evidence-Centered Design, moving systems and teams from fragile demos to production-ready operators."
 how_we_help:
   title: "How We Partner"
-  subtitle: "A fractional execution layer for rapid implementation cycles without the friction of permanent headcount."
+  subtitle: "Fractional technical leadership and scoped consulting sprints built for rapid execution."
   tracks:
     - number: "01"
       title: "AI Systems Architecture & Deployment Readiness"
@@ -27,7 +27,7 @@ why_partner:
     - "Rare combination of cognitive science, systems architecture, and organizational design, built on an MIT Brain & Cognitive Sciences foundation."
     - "Deep expertise in Evidence-Centered Design (ECD), essential for measuring subjective AI traits like technical judgment and verification skill."
     - "Track record spanning MIT, DeepLearning.AI, Workera, Factored, and DataCamp, reaching 120K to 200K+ learners."
-    - "Fractional execution layer: rapid implementation cycles without the friction of full-time headcount or global payroll."
+    - "Flexible engagement model: fractional leadership or scoped architecture sprints without full-time overhead or global payroll."
     - "Bilingual (English/Spanish) with direct access to US and Latin American enterprise markets."
 lead_architect:
   name: "Daniel Zysman"
