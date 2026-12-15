@@ -55,7 +55,7 @@ This protocol builds on three open engineering practices for bounded-context age
 
 - **[The Elephant-Goldfish Method (EGM)](https://egm.dev/guide/):** Separates persistent repository memory ("Elephant") from ephemeral execution workers ("Goldfish") so long-running projects do not degrade under context saturation.
 - **[REPPIT Framework (MLOps Community)](https://home.mlops.community/public/blogs/reppit-a-framework-to-ship-production-code-2-3x-faster):** Formalizes structured spec-first planning, isolated execution loops, and deterministic verification to ship production software faster without sacrificing reliability.
-- **[Cursor `pstack` Plugin](https://github.com/cursor/plugins/tree/main/pstack):** Codifies reusable engineering playbooks, explicit architectural checkpoints, and artifact-level verification before declaring work complete.
+- **[Cursor pstack Plugin](https://github.com/cursor/plugins/tree/main/pstack):** Codifies reusable engineering playbooks, explicit architectural checkpoints, and artifact-level verification before declaring work complete.
 
 ## Put Bounded-Context Engineering to Work
 
