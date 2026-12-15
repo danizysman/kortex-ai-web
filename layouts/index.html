@@ -358,32 +358,52 @@
 
 <!-- 06 // About & Pedigree -->
 <section id="about" class="max-w-5xl mx-auto px-6 py-20 border-b border-kortex-rule scroll-mt-6">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
         <!-- Left Column: Narrative + Mens agitat molem Thesis Callout -->
-        <div class="lg:col-span-6">
-            <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-3">{{ .Params.about.eyebrow }}</span>
-            <h2 class="font-display font-normal text-3xl md:text-4xl tracking-[-0.02em] text-kortex-ink leading-[1.15] mb-6">{{ .Params.about.title | safeHTML }}</h2>
-            <div class="space-y-4 text-kortex-umber text-base leading-relaxed">
-                {{ range .Params.about.paragraphs }}
-                <p>{{ . | safeHTML }}</p>
-                {{ end }}
+        <div class="lg:col-span-6 flex flex-col justify-between">
+            <div>
+                <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-3">{{ .Params.about.eyebrow }}</span>
+                <h2 class="font-display font-normal text-3xl md:text-4xl tracking-[-0.02em] text-kortex-ink leading-[1.15] mb-6">{{ .Params.about.title | safeHTML }}</h2>
+                <div class="space-y-4 text-kortex-umber text-base leading-relaxed">
+                    {{ range .Params.about.paragraphs }}
+                    <p>{{ . | safeHTML }}</p>
+                    {{ end }}
+                </div>
+
+                <!-- Featured Editorial Quote Card -->
+                <blockquote class="bg-kortex-paper border border-kortex-rule border-l-4 border-l-kortex-terracotta rounded-r-lg p-6 md:p-8 mt-8">
+                    <p class="font-display font-normal text-2xl md:text-[1.65rem] tracking-[-0.02em] text-kortex-ink leading-snug mb-2">
+                        {{ .Params.about.quote.latin }}
+                    </p>
+                    <footer class="font-mono text-xs uppercase tracking-[0.1em] text-kortex-umber mb-5">
+                        {{ .Params.about.quote.attribution | safeHTML }}
+                    </footer>
+                    <p class="italic font-medium text-kortex-ink text-base mb-3">
+                        {{ .Params.about.quote.thesis }}
+                    </p>
+                    <p class="text-kortex-umber text-sm md:text-base leading-relaxed">
+                        {{ .Params.about.quote.body }}
+                    </p>
+                </blockquote>
             </div>
 
-            <!-- Featured Editorial Quote Card -->
-            <blockquote class="bg-kortex-paper border border-kortex-rule border-l-4 border-l-kortex-terracotta rounded-r-lg p-6 md:p-8 mt-8">
-                <p class="font-display font-normal text-2xl md:text-[1.65rem] tracking-[-0.02em] text-kortex-ink leading-snug mb-2">
-                    {{ .Params.about.quote.latin }}
-                </p>
-                <footer class="font-mono text-xs uppercase tracking-[0.1em] text-kortex-umber mb-5">
-                    {{ .Params.about.quote.attribution | safeHTML }}
-                </footer>
-                <p class="italic font-medium text-kortex-ink text-base mb-3">
-                    {{ .Params.about.quote.thesis }}
-                </p>
-                <p class="text-kortex-umber text-sm md:text-base leading-relaxed">
-                    {{ .Params.about.quote.body }}
-                </p>
-            </blockquote>
+            <!-- External Profiles Row -->
+            <div class="pt-6 mt-8 border-t border-kortex-rule flex flex-wrap items-center gap-x-4 gap-y-2 font-mono text-xs uppercase tracking-[0.08em]">
+                <a href="https://www.linkedin.com/in/dzysman/" target="_blank" rel="noopener"
+                    class="text-kortex-clay hover:text-kortex-ink underline decoration-kortex-rule underline-offset-4 hover:decoration-kortex-clay transition-colors inline-flex items-center gap-1 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta rounded">
+                    LinkedIn <span aria-hidden="true">↗</span>
+                </a>
+                <span class="text-kortex-rule" aria-hidden="true">·</span>
+                <a href="https://github.com/danizysman" target="_blank" rel="noopener"
+                    class="text-kortex-clay hover:text-kortex-ink underline decoration-kortex-rule underline-offset-4 hover:decoration-kortex-clay transition-colors inline-flex items-center gap-1 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta rounded">
+                    GitHub <span aria-hidden="true">↗</span>
+                </a>
+                <span class="text-kortex-rule" aria-hidden="true">·</span>
+                <a href="https://scholar.google.com/citations?user=IC4_qIQAAAAJ&hl=en" target="_blank" rel="noopener"
+                    class="text-kortex-clay hover:text-kortex-ink underline decoration-kortex-rule underline-offset-4 hover:decoration-kortex-clay transition-colors inline-flex items-center gap-1 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta rounded">
+                    Google Scholar <span aria-hidden="true">↗</span>
+                </a>
+            </div>
         </div>
 
         <!-- Right Column: Selected Pedigree Ledger -->
@@ -394,12 +414,12 @@
             <ol class="divide-y divide-kortex-rule">
                 {{ range .Params.about.ledger }}
                 <li class="py-4 first:pt-5 last:pb-1">
-                    <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 mb-1">
+                    <div class="mb-1.5">
                         <div class="text-kortex-ink text-sm md:text-base leading-snug">
                             <strong class="font-semibold">{{ .org }}</strong>{{ if .role }} <span class="text-kortex-umber">— <em>{{ .role }}</em></span>{{ end }}
                         </div>
                         {{ if .period }}
-                        <span class="font-mono text-xs text-kortex-umber shrink-0">{{ .period }}</span>
+                        <span class="block font-mono text-xs text-kortex-umber mt-0.5">{{ .period }}</span>
                         {{ end }}
                     </div>
                     <p class="text-kortex-umber text-sm leading-relaxed">
