@@ -1,0 +1,47 @@
+{{ define "main" }}
+<article class="max-w-4xl mx-auto px-6 py-20">
+    <header class="mb-10">
+        <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-3">{{ .Params.kicker | default "Methodology" }}</span>
+        <h1 class="font-display font-normal text-4xl md:text-5xl leading-[1.12] tracking-[-0.02em] text-kortex-ink mb-6 text-balance">{{ .Title }}</h1>
+        {{ if .Description }}
+        <p class="text-lg md:text-xl text-kortex-umber leading-relaxed mb-6">{{ .Description }}</p>
+        {{ end }}
+        {{ if .Params.stack }}
+        <div class="bg-kortex-paper border border-kortex-rule px-5 py-4 rounded-lg">
+            <p class="font-mono text-xs text-kortex-umber">
+                <span class="text-kortex-ink font-semibold">Stack:</span> {{ .Params.stack }}
+            </p>
+        </div>
+        {{ end }}
+    </header>
+
+    {{ if .Params.diagram_image }}
+    <figure class="mb-12 bg-kortex-paper border border-kortex-rule rounded-lg p-4 md:p-6">
+        <img src="{{ .Params.diagram_image }}" alt="{{ .Params.diagram_alt | default .Title }}" class="w-full h-auto rounded">
+    </figure>
+    {{ end }}
+
+    <div class="text-kortex-umber text-base md:text-[1.0625rem] leading-relaxed space-y-6
+        [&_h2]:font-display [&_h2]:font-normal [&_h2]:text-2xl [&_h2]:md:text-3xl [&_h2]:tracking-[-0.02em] [&_h2]:text-kortex-ink [&_h2]:pt-6 [&_h2]:mb-3
+        [&_h3]:font-display [&_h3]:font-normal [&_h3]:text-xl [&_h3]:tracking-[-0.02em] [&_h3]:text-kortex-ink [&_h3]:pt-4 [&_h3]:mb-2
+        [&_p]:leading-relaxed
+        [&_strong]:text-kortex-ink [&_strong]:font-semibold
+        [&_ul]:space-y-2.5 [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:marker:text-kortex-terracotta
+        [&_ol]:space-y-2.5 [&_ol]:list-decimal [&_ol]:pl-5 [&_ol]:marker:text-kortex-terracotta
+        [&_code]:font-mono [&_code]:text-sm [&_code]:bg-kortex-paper [&_code]:border [&_code]:border-kortex-rule [&_code]:px-1.5 [&_code]:py-0.5 [&_code]:rounded [&_code]:text-kortex-ink
+        [&_a]:text-kortex-ink [&_a]:font-semibold [&_a]:underline [&_a]:decoration-kortex-terracotta [&_a]:underline-offset-4 [&_a:hover]:text-kortex-clay [&_a]:transition-colors">
+        {{ .Content }}
+    </div>
+
+    <div class="border-t border-kortex-rule mt-14 pt-8">
+        <a href="/#systems" class="inline-flex items-center gap-2 min-h-[44px] px-2.5 -mx-2.5 rounded font-mono text-xs uppercase tracking-[0.08em] font-semibold text-kortex-ink hover:text-kortex-clay hover:bg-kortex-paper transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta focus-visible:ring-offset-2 focus-visible:ring-offset-kortex-cream">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-kortex-terracotta" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd"
+                    d="M9.707 16.707a1 1 0 01-1.414 0l-6-6a1 1 0 010-1.414l6-6a1 1 0 011.414 1.414L5.414 9H17a1 1 0 110 2H5.414l4.293 4.293a1 1 0 010 1.414z"
+                    clip-rule="evenodd" />
+            </svg>
+            Back to Live Systems
+        </a>
+    </div>
+</article>
+{{ end }}

@@ -1,8 +1,8 @@
 {{ define "main" }}
 
-<!-- Hero Section -->
+<!-- 00 // Hero Section -->
 <header class="max-w-5xl mx-auto px-6 pt-12 pb-20 border-b border-kortex-rule">
-    <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-5">00 // Fractional AI Enablement</span>
+    <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-5">00 // Fractional AI Architecture &amp; Technical Consultancy</span>
     <h1 class="font-display font-normal [&_strong]:font-normal [&_b]:font-normal text-4xl sm:text-5xl lg:text-[3.35rem] text-kortex-ink leading-[1.12] tracking-[-0.02em] mb-8 text-balance">
         {{ .Params.hero.title | safeHTML }}
     </h1>
@@ -11,28 +11,23 @@
         <p>{{ . | safeHTML }}</p>
         {{ end }}
     </div>
-    <div class="flex flex-wrap gap-4 mt-8">
-        <a href="#how-we-partner"
+    <div class="flex flex-wrap gap-3 sm:gap-4 mt-8">
+        <a href="https://readiness.kortexintelligence.com" target="_blank" rel="noopener noreferrer"
             class="bg-kortex-terracotta text-kortex-ink hover:bg-kortex-clay hover:text-kortex-paper font-mono text-xs sm:text-sm uppercase tracking-[0.08em] font-semibold px-6 py-3 min-h-[44px] rounded-md transition-colors inline-flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta focus-visible:ring-offset-2 focus-visible:ring-offset-kortex-cream">
-            Explore Methodology
+            Run Readiness Diagnostic <span aria-hidden="true">↗</span>
         </a>
-        <a href="#case-studies"
+        <a href="#systems"
             class="bg-kortex-paper text-kortex-ink border border-kortex-rule hover:border-kortex-terracotta font-mono text-xs sm:text-sm uppercase tracking-[0.08em] font-semibold px-6 py-3 min-h-[44px] rounded-md transition-colors inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta focus-visible:ring-offset-2 focus-visible:ring-offset-kortex-cream">
-            View Case Studies
+            Explore Live Systems
         </a>
-        <a href="mailto:daniel@kortexintelligence.com"
-            onclick="gtag('event', 'generate_lead', { 'event_category': 'Contact', 'event_label': 'Email_Directly_Button' });"
+        <a href="#contact"
             class="bg-transparent text-kortex-ink border border-kortex-terracotta hover:bg-kortex-paper hover:border-kortex-clay font-mono text-xs sm:text-sm uppercase tracking-[0.08em] font-semibold px-6 py-3 min-h-[44px] rounded-md transition-colors inline-flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta focus-visible:ring-offset-2 focus-visible:ring-offset-kortex-cream">
-            <svg role="img" viewBox="0 0 24 24" class="h-4 w-4 fill-current text-kortex-terracotta" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <title>Gmail</title>
-                <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/>
-            </svg>
             Get in Touch
         </a>
     </div>
 </header>
 
-<!-- How We Help Section (Core Tracks) -->
+<!-- 01 // Engagement Tracks -->
 <section id="how-we-partner" class="max-w-5xl mx-auto px-6 py-20 border-b border-kortex-rule">
     <div class="mb-12 max-w-3xl">
         <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-3">01 // Engagement Tracks</span>
@@ -56,8 +51,8 @@
     </div>
 </section>
 
-<!-- Methodology Section -->
-<section class="max-w-5xl mx-auto px-6 py-20 border-b border-kortex-rule">
+<!-- 02 // Operating Loop -->
+<section id="methodology" class="max-w-5xl mx-auto px-6 py-20 border-b border-kortex-rule">
     <div class="mb-12 max-w-3xl">
         <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-3">02 // Operating Loop</span>
         <h2 class="font-display font-normal text-3xl md:text-4xl tracking-[-0.02em] text-kortex-ink mb-4">{{ .Params.methodology.title | safeHTML }}</h2>
@@ -66,132 +61,285 @@
         </p>
     </div>
 
-    <!-- The Diagram Flow / Grid -->
-    <div class="mt-12 max-w-4xl mx-auto">
-        <p class="text-kortex-ink text-lg leading-relaxed mb-10 text-center">
-            To achieve sustainable AI adoption, we synthesize strategic tokenomics, specialized training, and rigorous evaluation into a continuous feedback loop. This ensures your workforce confidently masters new AI workflows while maintaining governance and compounding ROI.
+    <div class="mt-10 grid md:grid-cols-2 gap-6">
+        <!-- 1. Strategy & Tokenomics -->
+        <div class="bg-kortex-paper border border-kortex-rule rounded-lg p-6 hover:border-kortex-terracotta transition-colors flex flex-col items-center text-center group">
+            <div class="w-14 h-14 bg-kortex-cream border border-kortex-rule rounded-full flex items-center justify-center mb-5 group-hover:border-kortex-terracotta transition-colors">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C56A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+            </div>
+            <h3 class="font-display font-normal text-lg tracking-[-0.02em] text-kortex-ink mb-2">1. Strategy &amp; Tokenomics</h3>
+            <p class="text-sm text-kortex-umber leading-relaxed">Queuing analysis, model routing, latency budgets, and TCO modeling.</p>
+        </div>
+
+        <!-- 2. Cognitive Enablement -->
+        <div class="bg-kortex-paper border border-kortex-rule rounded-lg p-6 hover:border-kortex-terracotta transition-colors flex flex-col items-center text-center group">
+            <div class="w-14 h-14 bg-kortex-cream border border-kortex-rule rounded-full flex items-center justify-center mb-5 group-hover:border-kortex-terracotta transition-colors">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C56A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z"></path><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2Z"></path></svg>
+            </div>
+            <h3 class="font-display font-normal text-lg tracking-[-0.02em] text-kortex-ink mb-2">2. Cognitive Enablement</h3>
+            <p class="text-sm text-kortex-umber leading-relaxed">Competency modeling, ECD ontologies, and interactive curriculum architecture.</p>
+        </div>
+
+        <!-- 3. Governance & Security -->
+        <div class="bg-kortex-paper border border-kortex-rule rounded-lg p-6 hover:border-kortex-terracotta transition-colors flex flex-col items-center text-center group">
+            <div class="w-14 h-14 bg-kortex-cream border border-kortex-rule rounded-full flex items-center justify-center mb-5 group-hover:border-kortex-terracotta transition-colors">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C56A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+            </div>
+            <h3 class="font-display font-normal text-lg tracking-[-0.02em] text-kortex-ink mb-2">3. Governance &amp; Security</h3>
+            <p class="text-sm text-kortex-umber leading-relaxed">Sandboxed execution, deterministic specs, privacy boundaries, and compliance.</p>
+        </div>
+
+        <!-- 4. Evaluation & ROI -->
+        <div class="bg-kortex-paper border border-kortex-rule rounded-lg p-6 hover:border-kortex-terracotta transition-colors flex flex-col items-center text-center group">
+            <div class="w-14 h-14 bg-kortex-cream border border-kortex-rule rounded-full flex items-center justify-center mb-5 group-hover:border-kortex-terracotta transition-colors">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C56A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"></path><path d="m19 9-5 5-4-4-3 3"></path></svg>
+            </div>
+            <h3 class="font-display font-normal text-lg tracking-[-0.02em] text-kortex-ink mb-2">4. Evaluation &amp; ROI</h3>
+            <p class="text-sm text-kortex-umber leading-relaxed">AST-based skill verification, production telemetry, and pipeline refinement.</p>
+        </div>
+    </div>
+</section>
+
+<!-- 03 // Live Systems & Reference Architectures -->
+<section id="systems" class="max-w-5xl mx-auto px-6 py-20 border-b border-kortex-rule">
+    <div class="mb-12 max-w-3xl">
+        <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-3">03 // Live Systems &amp; Reference Architectures</span>
+        <h2 class="font-display font-normal text-3xl md:text-4xl tracking-[-0.02em] text-kortex-ink mb-4">Built &amp; Shipped</h2>
+        <p class="text-kortex-umber text-lg leading-relaxed">
+            Architecture is best evaluated in production. Explore live interactive tools and deterministic reference implementations behind the Kortex methodology.
         </p>
+    </div>
 
-        <div class="grid md:grid-cols-2 gap-6 relative z-10">
-            <!-- 1. Strategy -->
-            <div class="bg-kortex-paper border border-kortex-rule rounded-lg p-6 hover:border-kortex-terracotta transition-colors flex flex-col items-center text-center group">
-                <div class="w-14 h-14 bg-kortex-cream border border-kortex-rule rounded-full flex items-center justify-center mb-5 group-hover:border-kortex-terracotta transition-colors">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C56A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+    <div class="grid md:grid-cols-2 gap-8">
+        <!-- Card 1: Deployment Readiness Gate -->
+        <article class="bg-kortex-paper border border-kortex-rule rounded-lg p-6 flex flex-col justify-between hover:border-kortex-terracotta transition-colors">
+            <div>
+                <div class="aspect-[16/9] w-full rounded-md overflow-hidden border border-kortex-rule bg-kortex-cream mb-6 flex items-center justify-center">
+                    <img src="/images/deployment-readiness-gate.svg"
+                        alt="Six-gate deployment readiness status and queuing curve schematic"
+                        class="w-full h-full object-contain">
                 </div>
-                <h3 class="font-display font-normal text-lg tracking-[-0.02em] text-kortex-ink mb-2">1. Strategy & Tokenomics</h3>
-                <p class="text-sm text-kortex-umber">Budgeting, Model Routing & Cost Sustainability</p>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <span class="font-mono text-xs uppercase tracking-[0.1em] px-2.5 py-1 rounded bg-kortex-cream border border-kortex-rule text-kortex-clay font-semibold">Live App</span>
+                </div>
+                <h3 class="font-display font-normal text-2xl tracking-[-0.02em] text-kortex-ink mb-3">
+                    <a href="https://readiness.kortexintelligence.com" target="_blank" rel="noopener noreferrer"
+                        class="hover:text-kortex-clay transition-colors inline-flex items-baseline gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta rounded">
+                        Deployment Readiness Gate <span class="font-mono text-sm text-kortex-clay" aria-hidden="true">↗</span>
+                    </a>
+                </h3>
+                <p class="text-kortex-umber text-sm leading-relaxed mb-5">
+                    Interactive six-gate stress test for production AI systems. Models queuing dynamics, multi-team token TCO, and operational risk across enterprise presets with exportable audit reports.
+                </p>
             </div>
+            <div class="pt-4 border-t border-kortex-rule space-y-3">
+                <p class="font-mono text-xs text-kortex-umber">
+                    <span class="text-kortex-ink font-semibold">Stack:</span> React 19, TypeScript, Vite, Tailwind CSS v4, Zod, lz-string, Vitest
+                </p>
+                <div class="flex flex-wrap items-center gap-x-4 gap-y-2 font-mono text-xs uppercase tracking-[0.06em] font-semibold">
+                    <a href="https://readiness.kortexintelligence.com" target="_blank" rel="noopener noreferrer"
+                        class="text-kortex-clay hover:text-kortex-ink transition-colors inline-flex items-center gap-1 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta rounded">
+                        Launch App <span aria-hidden="true">↗</span>
+                    </a>
+                    <span class="text-kortex-rule" aria-hidden="true">|</span>
+                    <a href="/methodology/deployment-readiness-gate/"
+                        class="text-kortex-ink hover:text-kortex-clay transition-colors inline-flex items-center gap-1 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta rounded">
+                        Architecture Note <span class="text-kortex-clay" aria-hidden="true">→</span>
+                    </a>
+                </div>
+            </div>
+        </article>
 
-            <!-- 2. Enablement -->
-            <div class="bg-kortex-paper border border-kortex-rule rounded-lg p-6 hover:border-kortex-terracotta transition-colors flex flex-col items-center text-center group">
-                <div class="w-14 h-14 bg-kortex-cream border border-kortex-rule rounded-full flex items-center justify-center mb-5 group-hover:border-kortex-terracotta transition-colors">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C56A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z"></path><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2Z"></path></svg>
+        <!-- Card 2: Kortex Curriculum & ECD Engine -->
+        <article class="bg-kortex-paper border border-kortex-rule rounded-lg p-6 flex flex-col justify-between hover:border-kortex-terracotta transition-colors">
+            <div>
+                <div class="aspect-[16/9] w-full rounded-md overflow-hidden border border-kortex-rule bg-kortex-cream mb-6 flex items-center justify-center">
+                    <img src="/images/curriculum-ecd-engine.svg"
+                        alt="Three-column Kortex Curriculum and ECD Engine pipeline showing 5-node LangGraph, 6-layer ECD DAG, and static Python AST evaluator"
+                        class="w-full h-full object-contain">
                 </div>
-                <h3 class="font-display font-normal text-lg tracking-[-0.02em] text-kortex-ink mb-2">2. Cognitive Enablement</h3>
-                <p class="text-sm text-kortex-umber">Competency Modeling, ECD & Curriculum Architecture</p>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <span class="font-mono text-xs uppercase tracking-[0.1em] px-2.5 py-1 rounded bg-kortex-cream border border-kortex-rule text-kortex-clay font-semibold">Live App</span>
+                </div>
+                <h3 class="font-display font-normal text-2xl tracking-[-0.02em] text-kortex-ink mb-3">
+                    <a href="https://curriculum.kortexintelligence.com" target="_blank" rel="noopener noreferrer"
+                        class="hover:text-kortex-clay transition-colors inline-flex items-baseline gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta rounded">
+                        Kortex Curriculum &amp; ECD Engine <span class="font-mono text-sm text-kortex-clay" aria-hidden="true">↗</span>
+                    </a>
+                </h3>
+                <p class="text-kortex-umber text-sm leading-relaxed mb-5">
+                    Multi-agent curriculum synthesizer backed by an interactive Evidence-Centered Design ontology graph and a deterministic Python AST evaluator for verifying real coding competence.
+                </p>
             </div>
+            <div class="pt-4 border-t border-kortex-rule space-y-3">
+                <p class="font-mono text-xs text-kortex-umber">
+                    <span class="text-kortex-ink font-semibold">Stack:</span> FastAPI, LangGraph, Vertex AI, Pydantic v2, Python AST, React 19, TypeScript, React Flow
+                </p>
+                <div class="flex flex-wrap items-center gap-x-4 gap-y-2 font-mono text-xs uppercase tracking-[0.06em] font-semibold">
+                    <a href="https://curriculum.kortexintelligence.com" target="_blank" rel="noopener noreferrer"
+                        class="text-kortex-clay hover:text-kortex-ink transition-colors inline-flex items-center gap-1 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta rounded">
+                        Launch App <span aria-hidden="true">↗</span>
+                    </a>
+                    <span class="text-kortex-rule" aria-hidden="true">|</span>
+                    <a href="/methodology/curriculum-ecd-engine/"
+                        class="text-kortex-ink hover:text-kortex-clay transition-colors inline-flex items-center gap-1 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta rounded">
+                        Architecture Note <span class="text-kortex-clay" aria-hidden="true">→</span>
+                    </a>
+                </div>
+            </div>
+        </article>
 
-            <!-- 4. Evaluation (Placed bottom-left for visual circular loop) -->
-            <div class="bg-kortex-paper border border-kortex-rule rounded-lg p-6 hover:border-kortex-terracotta transition-colors flex flex-col items-center text-center group">
-                <div class="w-14 h-14 bg-kortex-cream border border-kortex-rule rounded-full flex items-center justify-center mb-5 group-hover:border-kortex-terracotta transition-colors">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C56A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"></path><path d="m19 9-5 5-4-4-3 3"></path></svg>
+        <!-- Card 3: Local-First Hybrid RAG & MCP Server -->
+        <article class="bg-kortex-paper border border-kortex-rule rounded-lg p-6 flex flex-col justify-between hover:border-kortex-terracotta transition-colors">
+            <div>
+                <div class="aspect-[16/9] w-full rounded-md overflow-hidden border border-kortex-rule bg-kortex-cream mb-6 flex items-center justify-center">
+                    <img src="/images/rag-vertical-stack.svg"
+                        alt="Local-First Hybrid RAG and MCP Server architecture combining Parquet snapshots, embedded DuckDB, FastEmbed, Qdrant Cloud, and Cloud Run"
+                        class="w-full h-full object-contain">
                 </div>
-                <h3 class="font-display font-normal text-lg tracking-[-0.02em] text-kortex-ink mb-2">4. Evaluation & ROI</h3>
-                <p class="text-sm text-kortex-umber">Skill Acquisition, Token Efficiency & Pipeline Refinement</p>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <span class="font-mono text-xs uppercase tracking-[0.1em] px-2.5 py-1 rounded bg-kortex-cream border border-kortex-rule text-kortex-clay font-semibold">Reference Architecture</span>
+                </div>
+                <h3 class="font-display font-normal text-2xl tracking-[-0.02em] text-kortex-ink mb-3">
+                    <a href="https://github.com/danizysman/linkedin-rag-posts" target="_blank" rel="noopener noreferrer"
+                        class="hover:text-kortex-clay transition-colors inline-flex items-baseline gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta rounded">
+                        Local-First Hybrid RAG &amp; MCP Server <span class="font-mono text-sm text-kortex-clay" aria-hidden="true">↗</span>
+                    </a>
+                </h3>
+                <p class="text-kortex-umber text-sm leading-relaxed mb-5">
+                    Zero-bloat semantic retrieval and MCP server combining embedded DuckDB, Parquet snapshots, FastEmbed, and Qdrant Cloud. Built to demonstrate fast, auditable knowledge pipelines without heavy cloud lock-in.
+                </p>
             </div>
+            <div class="pt-4 border-t border-kortex-rule space-y-3">
+                <p class="font-mono text-xs text-kortex-umber">
+                    <span class="text-kortex-ink font-semibold">Stack:</span> FastAPI, Qdrant, FastEmbed, DuckDB, Parquet, GCS, Gemini, MCP, Cloud Run
+                </p>
+                <div class="flex flex-wrap items-center gap-x-4 gap-y-2 font-mono text-xs uppercase tracking-[0.06em] font-semibold">
+                    <a href="/methodology/local-first-rag-mcp/"
+                        class="text-kortex-ink hover:text-kortex-clay transition-colors inline-flex items-center gap-1 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta rounded">
+                        Architecture Note <span class="text-kortex-clay" aria-hidden="true">→</span>
+                    </a>
+                    <span class="text-kortex-rule" aria-hidden="true">|</span>
+                    <a href="https://github.com/danizysman/linkedin-rag-posts" target="_blank" rel="noopener noreferrer"
+                        class="text-kortex-clay hover:text-kortex-ink transition-colors inline-flex items-center gap-1 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta rounded">
+                        GitHub <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </div>
+        </article>
 
-            <!-- 3. Governance (Placed bottom-right) -->
-            <div class="bg-kortex-paper border border-kortex-rule rounded-lg p-6 hover:border-kortex-terracotta transition-colors flex flex-col items-center text-center group">
-                <div class="w-14 h-14 bg-kortex-cream border border-kortex-rule rounded-full flex items-center justify-center mb-5 group-hover:border-kortex-terracotta transition-colors">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C56A3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+        <!-- Card 4: Spec-Driven Agentic Harness -->
+        <article class="bg-kortex-paper border border-kortex-rule rounded-lg p-6 flex flex-col justify-between hover:border-kortex-terracotta transition-colors">
+            <div>
+                <div class="aspect-[16/9] w-full rounded-md overflow-hidden border border-kortex-rule bg-kortex-cream mb-6 flex items-center justify-center">
+                    <img src="/images/elephant-goldfish-loops.svg"
+                        alt="Spec-Driven Agentic Harness diagram showing persistent Elephant architectural specs driving isolated Goldfish subagent slices and automated verification gates"
+                        class="w-full h-full object-contain">
                 </div>
-                <h3 class="font-display font-normal text-lg tracking-[-0.02em] text-kortex-ink mb-2">3. Governance & Security</h3>
-                <p class="text-sm text-kortex-umber">Privacy, Guardrails & Compliance</p>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <span class="font-mono text-xs uppercase tracking-[0.1em] px-2.5 py-1 rounded bg-kortex-cream border border-kortex-rule text-kortex-umber font-semibold">Methodology</span>
+                </div>
+                <h3 class="font-display font-normal text-2xl tracking-[-0.02em] text-kortex-ink mb-3">
+                    <a href="/methodology/spec-driven-agentic-harness/"
+                        class="hover:text-kortex-clay transition-colors inline-flex items-baseline gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta rounded">
+                        Spec-Driven Agentic Harness <span class="font-mono text-sm text-kortex-clay" aria-hidden="true">↗</span>
+                    </a>
+                </h3>
+                <p class="text-kortex-umber text-sm leading-relaxed mb-5">
+                    Context-bounded engineering protocol using isolated subagent loops and explicit architectural specs to prevent context rot and regression across multi-slice builds.
+                </p>
             </div>
-        </div>
+            <div class="pt-4 border-t border-kortex-rule space-y-3">
+                <p class="font-mono text-xs text-kortex-umber">
+                    <span class="text-kortex-ink font-semibold">Stack:</span> Antigravity / Claude Code, pstack Playbooks, Bounded Context Loops, Verification Gates
+                </p>
+                <div class="flex flex-wrap items-center gap-x-4 gap-y-2 font-mono text-xs uppercase tracking-[0.06em] font-semibold">
+                    <a href="/methodology/spec-driven-agentic-harness/"
+                        class="text-kortex-clay hover:text-kortex-ink transition-colors inline-flex items-center gap-1 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta rounded">
+                        Read Protocol <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+            </div>
+        </article>
     </div>
 </section>
 
-<!-- Case Studies Section -->
+<!-- 04 // Selected Client Impact -->
 <section id="case-studies" class="max-w-5xl mx-auto px-6 py-20 border-b border-kortex-rule">
-    {{ $caseStudies := (where .Site.RegularPages "Section" "case-studies").ByWeight }}
-    {{ range $index, $element := $caseStudies }}
-    {{ if $index }}
-    <hr class="border-kortex-rule mb-20">
-    {{ end }}
-    <div class="{{ if lt (add $index 1) (len $caseStudies) }}mb-20{{ end }}">
-        <div class="mb-8">
-            <span class="font-mono font-medium tracking-[0.14em] text-xs uppercase text-kortex-umber">03 // Case Study {{ add $index 1 }}</span>
-            <h2 class="font-display font-normal text-3xl md:text-4xl tracking-[-0.02em] text-kortex-ink mt-2 mb-4">{{ .Title }}</h2>
-            <div class="bg-kortex-paper border border-kortex-rule p-6 rounded-lg text-kortex-umber space-y-2">
-                <p><strong class="text-kortex-ink font-semibold">The Context:</strong> {{ .Params.context | safeHTML }}</p>
-                <p><strong class="text-kortex-ink font-semibold">The Deliverable:</strong> {{ .Params.deliverable | safeHTML }}</p>
-            </div>
-        </div>
+    <div class="mb-12 max-w-3xl">
+        <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-3">04 // Selected Client Impact</span>
+        <h2 class="font-display font-normal text-3xl md:text-4xl tracking-[-0.02em] text-kortex-ink">Enterprise Track Record</h2>
+    </div>
 
-        {{ if .Params.loom_url }}
-        <!-- Loom Embed -->
-        <div class="relative w-full aspect-video rounded-md overflow-hidden border border-kortex-rule bg-kortex-ink mb-10">
-            <iframe src="{{ .Params.loom_url }}" frameborder="0" webkitallowfullscreen mozallowfullscreen
-                allowfullscreen class="absolute top-0 left-0 w-full h-full"></iframe>
-        </div>
-        {{ end }}
-
-        {{ if .Params.diagram }}
-        <!-- Mermaid Diagram Embed -->
-        <div class="mb-10 bg-kortex-paper border border-kortex-rule rounded-lg p-6 md:p-8 flex justify-center overflow-x-auto">
-            <div class="mermaid">
-{{ .Params.diagram | safeHTML }}
-            </div>
-        </div>
-        {{ end }}
-
-        {{ if .Params.html_diagram }}
-        <!-- HTML Diagram Embed -->
-        <div class="mb-10 overflow-x-auto">
-            {{ .Params.html_diagram | safeHTML }}
-        </div>
-        {{ end }}
-
-        {{ $hasImpact := isset .Params "impact" }}
-        {{ $gridClass := "grid md:grid-cols-2 gap-10" }}
-        {{ if $hasImpact }}
-        {{ $gridClass = "grid md:grid-cols-3 gap-8" }}
-        {{ end }}
-
-        <div class="{{ $gridClass }}">
+    <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-kortex-paper border border-kortex-rule rounded-lg p-6 md:p-8 flex flex-col justify-between">
             <div>
-                <h4 class="font-mono text-xs uppercase tracking-[0.12em] font-semibold text-kortex-ink mb-3">The Challenge</h4>
-                <p class="text-kortex-umber text-sm leading-relaxed">{{ .Params.challenge | safeHTML }}</p>
+                <div class="mb-3">
+                    <span class="font-mono text-xs uppercase tracking-[0.1em] px-2.5 py-1 rounded bg-kortex-cream border border-kortex-rule text-kortex-umber font-semibold">Developer Platform</span>
+                </div>
+                <h3 class="font-display font-normal text-xl md:text-2xl tracking-[-0.02em] text-kortex-ink mb-3">
+                    <a href="https://app.datacamp.com/learn/courses/software-development-with-claude-code" target="_blank" rel="noopener noreferrer"
+                        class="hover:text-kortex-clay transition-colors inline-flex items-baseline gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta rounded">
+                        DataCamp &amp; Anthropic Academy (Terminal-Native Agentic Curriculum) <span class="font-mono text-sm text-kortex-clay" aria-hidden="true">↗</span>
+                    </a>
+                </h3>
+                <p class="text-kortex-umber text-sm md:text-base leading-relaxed">
+                    Architected the industry's first terminal-native Software Development with Claude Code course and led the technical porting of 6+ Anthropic Academy courses. Preserved Anthropic's safety-first methodology inside a sandboxed browser terminal, scaling human-in-the-loop agentic workflows to tens of thousands of developers.
+                </p>
             </div>
+        </div>
+
+        <div class="bg-kortex-paper border border-kortex-rule rounded-lg p-6 md:p-8 flex flex-col justify-between">
             <div>
-                <h4 class="font-mono text-xs uppercase tracking-[0.12em] font-semibold text-kortex-ink mb-3">The Solution</h4>
-                <ul
-                    class="text-kortex-umber text-sm leading-relaxed space-y-2 list-disc pl-4 marker:text-kortex-terracotta [&_strong]:text-kortex-ink [&_strong]:font-semibold">
-                    {{ range .Params.solution }}
-                    <li>{{ . | markdownify }}</li>
-                    {{ end }}
-                </ul>
+                <div class="mb-3">
+                    <span class="font-mono text-xs uppercase tracking-[0.1em] px-2.5 py-1 rounded bg-kortex-cream border border-kortex-rule text-kortex-umber font-semibold">Enterprise Deployment</span>
+                </div>
+                <h3 class="font-display font-normal text-xl md:text-2xl tracking-[-0.02em] text-kortex-ink mb-3">
+                    Workera (Cross-Provider RAG Recommender)
+                </h3>
+                <p class="text-kortex-umber text-sm md:text-base leading-relaxed">
+                    Engineered a production Retrieval-Augmented Generation pipeline syncing course metadata across siloed enterprise catalogs (Coursera, Udemy, DataCamp, Udacity). Connected semantic search directly to assessed skill gaps to automate personalized upskilling.
+                </p>
             </div>
-            {{ if $hasImpact }}
+        </div>
+
+        <div class="bg-kortex-paper border border-kortex-rule rounded-lg p-6 md:p-8 flex flex-col justify-between">
             <div>
-                <h4 class="font-mono text-xs uppercase tracking-[0.12em] font-semibold text-kortex-ink mb-3">The Impact</h4>
-                <ul class="text-kortex-umber text-sm leading-relaxed space-y-2 list-disc pl-4 marker:text-kortex-terracotta">
-                    {{ range .Params.impact }}
-                    <li>{{ . | safeHTML }}</li>
-                    {{ end }}
-                </ul>
+                <div class="mb-3">
+                    <span class="font-mono text-xs uppercase tracking-[0.1em] px-2.5 py-1 rounded bg-kortex-cream border border-kortex-rule text-kortex-umber font-semibold">Enterprise Platform</span>
+                </div>
+                <h3 class="font-display font-normal text-xl md:text-2xl tracking-[-0.02em] text-kortex-ink mb-3">
+                    Factored.ai (In-House LXP/LMS &amp; Continuous Learning)
+                </h3>
+                <p class="text-kortex-umber text-sm md:text-base leading-relaxed">
+                    Designed and built an in-house LXP/LMS and continuous technical learning program for an AI engineering consultancy. Aligned hands-on upskilling tracks and competency milestones with live client delivery demands, scaling internal capability and reducing employee attrition to below 4%.
+                </p>
             </div>
-            {{ end }}
+        </div>
+
+        <div class="bg-kortex-paper border border-kortex-rule rounded-lg p-6 md:p-8 flex flex-col justify-between">
+            <div>
+                <div class="mb-3">
+                    <span class="font-mono text-xs uppercase tracking-[0.1em] px-2.5 py-1 rounded bg-kortex-cream border border-kortex-rule text-kortex-umber font-semibold">Public Program</span>
+                </div>
+                <h3 class="font-display font-normal text-xl md:text-2xl tracking-[-0.02em] text-kortex-ink mb-3">
+                    <a href="https://coursiv.io/blog/ai-for-educators-course" target="_blank" rel="noopener noreferrer"
+                        class="hover:text-kortex-clay transition-colors inline-flex items-baseline gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta rounded">
+                        Coursiv (AI Certificate Program &amp; Educators Track) <span class="font-mono text-sm text-kortex-clay" aria-hidden="true">↗</span>
+                    </a>
+                </h3>
+                <p class="text-kortex-umber text-sm md:text-base leading-relaxed">
+                    Evaluated and architected structured learning milestones for non-technical novices and educators, moving learners past basic prompting into practical intuition, critical judgment, and safe generative AI workflows.
+                </p>
+            </div>
         </div>
     </div>
-    {{ end }}
 </section>
 
-<!-- Why Partner Section -->
+<!-- 05 // Differentiation -->
 <section class="max-w-5xl mx-auto px-6 py-20 border-b border-kortex-rule">
     <div class="mb-4">
-        <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-3">04 // Differentiation</span>
+        <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-3">05 // Differentiation</span>
         <h2 class="font-display font-normal text-3xl md:text-4xl tracking-[-0.02em] text-kortex-ink mb-8">{{ .Params.why_partner.title }}</h2>
         <ul class="space-y-6">
             {{ range .Params.why_partner.points }}
@@ -208,8 +356,8 @@
     </div>
 </section>
 
-<!-- Lead Architect Section -->
-<section class="max-w-5xl mx-auto px-6 py-20">
+<!-- 06 // Principal -->
+<section id="contact" class="max-w-5xl mx-auto px-6 py-20">
     <div class="flex flex-col md:flex-row gap-10 items-start">
         <div
             class="w-24 h-24 shrink-0 rounded-full bg-kortex-paper border border-kortex-rule overflow-hidden flex items-center justify-center">
@@ -217,14 +365,24 @@
                 class="w-full h-full object-cover">
         </div>
         <div>
-            <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-2">05 // Principal</span>
-            <h2 class="font-display font-normal text-2xl md:text-3xl tracking-[-0.02em] text-kortex-ink mb-1">{{ .Params.lead_architect.name }}</h2>
-            <h3 class="font-display font-normal text-lg tracking-[-0.01em] text-kortex-umber mb-4">{{ .Params.lead_architect.title }}</h3>
-            <div class="space-y-4 text-kortex-umber leading-relaxed text-sm">
+            <span class="block font-mono text-xs uppercase tracking-[0.14em] text-kortex-umber mb-2">06 // Principal</span>
+            <h2 class="font-display font-normal text-2xl md:text-3xl tracking-[-0.02em] text-kortex-ink mb-4">
+                {{ .Params.lead_architect.name }} <span class="text-kortex-umber">| {{ .Params.lead_architect.title }}</span>
+            </h2>
+            <div class="space-y-4 text-kortex-umber leading-relaxed text-sm mb-6">
                 {{ range .Params.lead_architect.paragraphs }}
                 <p>{{ . | safeHTML }}</p>
                 {{ end }}
             </div>
+            <a href="mailto:daniel@kortexintelligence.com"
+                onclick="gtag('event', 'generate_lead', { 'event_category': 'Contact', 'event_label': 'Email_Directly_Button' });"
+                class="bg-kortex-terracotta text-kortex-ink hover:bg-kortex-clay hover:text-kortex-paper font-mono text-xs sm:text-sm uppercase tracking-[0.08em] font-semibold px-6 py-3 min-h-[44px] rounded-md transition-colors inline-flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kortex-terracotta focus-visible:ring-offset-2 focus-visible:ring-offset-kortex-cream">
+                <svg role="img" viewBox="0 0 24 24" class="h-4 w-4 fill-current" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <title>Email</title>
+                    <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/>
+                </svg>
+                daniel@kortexintelligence.com
+            </a>
         </div>
     </div>
 </section>
